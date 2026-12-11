@@ -75,4 +75,10 @@ The report includes:
 
 ## 8. Conclusion
 
-This
+This case study demonstrates the fundamental principles of enterprise network design through three different network scenarios. It provides an understanding of network architecture, IP addressing, VLAN segmentation, routing techniques and network management.
+
+The proposed designs provide a structured reference for enterprise network implementation and evaluation.
+
+Domain: Computer Networks and Enterprise Network Design
+
+Submitted as part of: Cisco Networking Certification Practical Coursework
