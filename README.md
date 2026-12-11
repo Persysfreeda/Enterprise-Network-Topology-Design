@@ -59,7 +59,9 @@ The report includes:
 
 ## 6. Complete Case Study Report
 
-[View / Download the Case Study Report (PDF)](./Enterprise_Network_Topologies_Persys_Freeda_J.pdf)
+## 6. Case Study Report
+
+The complete workshop report is included in this repository as a PDF document.
 
 ## 7. Submitted By
 
